@@ -1,5 +1,6 @@
 # LynqIt
 LynqIt a Chat Application
+
 A comprehensive real-time chat application built with React, Socket.IO, and Node.js. LynqIt provides an experience full of advanced features including personal and group messaging, status updates, media sharing, and more.
 
 🚀 Key Features
